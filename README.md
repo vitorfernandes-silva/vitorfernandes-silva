@@ -14,7 +14,7 @@ Araras, SP · Atendimento e trabalho remoto para todo o Brasil
 
 ## Sobre mim
 
-Sou estudante de Sistemas de Informação na FHO Uniararas, na metade do curso, com previsão de formatura em dezembro de 2027. Antes, cursei Ciência da Computação na UFSCar e me formei técnico em Mecatrônica pela ETEC.
+Sou estudante de Sistemas de Informação na FHO Uniararas, na metade do curso, com previsão de formatura em 2028. Antes, cursei Ciência da Computação na UFSCar e me formei técnico em Mecatrônica pela ETEC.
 
 Na prática, já construo sistemas web, landing pages e automações para clientes reais. Fundei a V2 Growth, agência de marketing digital onde atendi mais de 70 empresas, gerenciei mais de R$ 200 mil em anúncios e ajudei a gerar mais de R$ 1 milhão em faturamento para clientes.
 
